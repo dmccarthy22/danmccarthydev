@@ -1,0 +1,26 @@
+micronaut:
+  application:
+    name: danmccarthydev
+  server:
+    cors:
+      enabled: true
+  router:
+    static-resources:
+      jsonschema:
+        paths: classpath:META-INF/schemas
+        mapping: /schemas/**
+datasources:
+  default:
+    url: ${DATASOURCES_DEFAULT_URL:`jdbc:postgresql://localhost:5432/danmccarthy`}
+    username: ${DATASOURCES_DEFAULT_USERNAME:`postgres`}
+    password: ${DATASOURCES_DEFAULT_PASSWORD:`postgrespw`}
+    driver-class-name: org.postgresql.Driver
+    dialect: POSTGRES
+
+flyway:
+  datasources:
+    default:
+      enabled: true
+
+#redis:
+#  uri: ${REDIS_URI:`redis://localhost:6379`}

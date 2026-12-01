@@ -1,0 +1,6 @@
+applicationType: default
+defaultPackage: com.danmccarthyportfolio
+testFramework: spock
+sourceLanguage: java
+buildTool: gradle
+features: [annotation-api, app-name, flyway, gcp-logging, gcp-pubsub, gitignore, gradle, http-client, jackson-databind, java, java-application, json-schema, json-schema-validation, logback, micronaut-aot, micronaut-build, micronaut-configuration-validation-gradle-plugin, micronaut-http-validation, netty-server, object-storage-gcp, openapi, readme, serialization-jackson, shade, spock, static-resources, views-velocity, yaml, yaml-build]

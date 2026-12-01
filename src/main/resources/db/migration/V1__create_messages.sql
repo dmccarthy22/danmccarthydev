@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS messages (
+    id UUID PRIMARY KEY,
+    message VARCHAR(1000) NOT NULL,
+    author VARCHAR(255) NOT NULL,
+    like_count INT NOT NULL DEFAULT 0,
+    timestamp TIMESTAMP WITH TIME ZONE NOT NULL
+);
